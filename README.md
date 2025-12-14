@@ -4,7 +4,7 @@
 
 **A Gorilla Tag Cheat built to last**
 
-[![Version](https://img.shields.io/github/v/release/CheemsPookieAlt/Spectral-Menu/version?display_name=release&style=for-the-badge&label=Version&color=%23983DFF)](https://github.com/CheemsPookieAlt/Spectral-Menu/releases)
+[![Version](https://img.shields.io/github/v/release/CheemsPookieAlt/Spectral-Menu?display_name=release&style=for-the-badge&label=Version&color=%23983DFF)](https://github.com/CheemsPookieAlt/Spectral-Menu/releases)
 [![Discord](https://img.shields.io/discord/1363396224547553444?style=for-the-badge&color=%23983DFF)]([https://discord.gg/QFeUpmg8vd](https://discord.gg/spectral-mist-1360833843875287110))
 ---
 
