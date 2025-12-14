@@ -19,7 +19,7 @@ Welcome to **Spectral** – a mod menu made to be simple, free, and always up to
   Anyone can check the code to make sure it’s clean and safe.
 
 * **🔄 Frequent Updates:**
-  We update Elixir regularly so it stays working and undetected with every new patch.
+  We update Spectral regularly so it stays working and undetected with every new patch.
 
 * **💬 Join the Community:**
   Got questions or need help? Hop into our Discord and chat with the team or other users.
