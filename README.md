@@ -15,8 +15,6 @@ Welcome to **Spectral** – a mod menu made to be simple, free, and always up to
 
 * **🆓 Free Forever:**
   Spectral is and always will be a free menu so anyone can use it.
-* **📂 Open Source:**
-  Anyone can check the code to make sure it’s clean and safe.
 
 * **🔄 Frequent Updates:**
   We update Spectral regularly so it stays working and undetected with every new patch.
